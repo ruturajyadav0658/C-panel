@@ -1,0 +1,80 @@
+.firsttable {
+  width:max-content;
+  display: flex;
+  flex-direction: row;
+}
+.table {
+  border: none;
+  width:50%;
+  border-spacing: 0px;
+}
+
+.table thead th {
+  font-style: italic;
+  font-size: 12px;
+  vertical-align: middle;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  color: rgb(170, 22, 22);
+}
+
+.table a {
+  color: black;
+}
+
+.table tr td {
+  font-size: 10px;
+  padding: 4px 6px;
+  vertical-align: middle;
+  border-bottom: none;
+}
+
+.createmail{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  width:500px;
+}
+.createmail a{
+  color: rgb(71, 70, 70);
+  font: bold;
+  font-size: 10px;
+}
+.bold{
+  color: black;
+  font-weight: bold;
+  font-size:10px;
+}
+
+.statusactive {
+  color: #198754 !important;
+  font-weight: 600;
+}
+.statusactive a {
+  color: #198754 !important;
+  font-weight: 600;
+}
+
+.statussuspended {
+  color: #dc3545 !important;
+  font-weight: 600;
+}
+
+.statussuspended a {
+  color: #dc3545 !important;
+  font-weight: 600;
+}
+
+.statusonhold {
+  color: #fd7e14 !important;
+  font-weight: 600;
+}
+
+.statusonhold a {
+  color: #fd7e14 !important;
+  font-weight: 600;
+}
+
+.secondtable {
+  width: 100%;
+}

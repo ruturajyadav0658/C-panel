@@ -1,0 +1,51 @@
+.header{
+  text-align: end;
+}
+
+.domain{
+color: black;
+font-size: 12px;
+font-weight:bold;
+cursor: pointer;
+margin-left: 10px;
+gap: 1rem;
+}
+
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  border-spacing: 0px;
+  
+}
+
+.table td {
+  font-size: 11px;
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+.table thead th{
+  font-size: 12px;
+  font-style: italic;
+  
+  text-align: left;
+  padding: 8px 10px;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  color:rgb(170, 22, 22);
+}
+
+
+
+.table tr td{
+  border-bottom: none;
+  font-size:10px;
+  font-weight: bold;
+
+}
+
+.table .nonbold{
+font-weight:normal;
+font-size: 11px;
+}

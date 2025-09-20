@@ -1,0 +1,76 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.img {
+  height: 50px;
+  width: 50px;
+  border-radius: 4rem;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+.p {
+  font-size: 10px;
+  color: black;
+  gap: 20px;
+}
+.a {
+  font-size: 10px;
+  font-style: italic;
+  color: black;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.verified  a{
+  color:green;
+  font-weight: bold;
+  font-size: small;
+  text-decoration: none;
+}
+
+.space {
+  word-spacing: 50px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+}
+
+.email {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 50%;
+}
+
+.phone {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 45%;
+}
+
+.business{
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+.businesscontainer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+}
+

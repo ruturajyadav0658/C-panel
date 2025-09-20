@@ -1,0 +1,42 @@
+.headerleft{
+   width: 50%;
+  
+}
+.headerright {
+  font-size: 1rem;
+  color: #555;
+  width: 50%;
+  height: 90px;
+  display: flex;
+  flex-direction:row;
+  gap: 0.2rem;
+  justify-content: end;
+  align-items: center;
+}
+
+.imagecontent{
+  display: flex;
+  flex-direction:row;
+  gap: 0.2rem;
+  justify-content: center;
+  align-items: center;
+  width: 20%;
+  height: 90px;
+ 
+}
+
+.content{
+  display: flex;
+  flex-direction:column;
+  width: 30%;
+  height: 80px;
+  padding: 0rem 0rem;
+}
+
+.img {
+  
+  height: 50px;
+  width: 50px;
+  border-radius: 4rem;
+}
+
